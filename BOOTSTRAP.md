@@ -120,13 +120,19 @@ derivation rules. See § 11 Open Work.
 
 ```powershell
 # Install Git for Windows from https://git-scm.com if not present
-git clone <repo-url> C:\Answer\projects\greentech-portal-automation
-cd C:\Answer\projects\greentech-portal-automation
+git clone https://github.com/kingram5/Greentech---bom---pipeline-.git C:\greentech-bom-pipeline
+cd C:\greentech-bom-pipeline
 ```
 
-Repo is part of Kyle's larger `C:\Answer` vault. The vault root has its own
-`.gitignore` covering `.env`, so credentials never get committed even if you
-put them at the project root.
+(Yes the repo slug really has triple hyphens + a trailing hyphen — that's how
+the GitHub repo was named, don't "correct" it.) The clone destination above
+is a fresh top-level folder; on Kyle's original PC the project lives at
+`C:\Answer\projects\greentech-portal-automation\` as a subfolder of his
+personal vault. Either layout works — paths in the rest of this doc assume
+the project root, not a specific parent.
+
+The repo's own `.gitignore` covers `.env`, runtime outputs under
+`reports/planset-pipeline/`, and `.venv/` — credentials never get committed.
 
 ### 3.2 Install Python + uv
 
