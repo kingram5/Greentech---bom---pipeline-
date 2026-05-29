@@ -1,0 +1,27 @@
+{
+  "order_number": "1129220",
+  "customer_slug": "luminate-energy",
+  "panel_sku": "HANWHA Q.PEAK DUO BLK ML-G10+ 410",
+  "panel_wattage": 410,
+  "panel_dimensions_in": {"length": 74.00, "width": 41.10},
+  "row_groups": [
+    {"orientation": "portrait", "rows": 1, "panels_per_row": 22, "roof_id": "R1"},
+    {"orientation": "portrait", "rows": 1, "panels_per_row": 10, "roof_id": "R2"},
+    {"orientation": "portrait", "rows": 1, "panels_per_row": 3, "roof_id": "R3"},
+    {"orientation": "portrait", "rows": 1, "panels_per_row": 2, "roof_id": "R4"},
+    {"orientation": "portrait", "rows": 1, "panels_per_row": 2, "roof_id": "R5"}
+  ],
+  "inverter_system": "tesla_string",
+  "inverter_model": "TESLA 7600 (x2)",
+  "inverter_quantity": 2,
+  "racking_mfr": "k2_crossrail",
+  "battery_target_kwh": 0,
+  "planset_explicit_quantities": {
+    "total_attachments": 148,
+    "rsd_count": 15,
+    "roof_module_counts": [22, 10, 3, 2, 2],
+    "string_count": 4,
+    "modules_per_string": [11, 11, 9, 8]
+  },
+  "_notes": "Chery Residence Lauderdale Lakes FL, 5 roofs (R1=22 rolled comp 5deg, R2-R5 shingle 18deg). 39 Hanwha 410W. TWO Tesla 7600 inverters (15.2kW AC total). FL high wind 170mph, tighter 24in spacing drives 148 attachments. K2 racking."
+}

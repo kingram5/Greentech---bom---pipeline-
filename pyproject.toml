@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "greentech-portal-automation"
+version = "0.1.0"
+description = "Greentech portal resolver, audit, stock ingest, and billing checklist scaffold"
+requires-python = ">=3.11"
+dependencies = ["PyYAML>=6.0", "pdfplumber>=0.11", "openpyxl>=3.1", "reportlab>=4.0"]
+
+[project.scripts]
+gtpa = "greentech_portal_automation.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

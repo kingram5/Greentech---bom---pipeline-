@@ -1,0 +1,97 @@
+{
+  "customer": "NXT Level",
+  "customer_id": "nxt-level",
+  "version": "2026-05-01T00:00:00Z",
+  "category_defaults": {
+    "module": {
+      "sku": "SIL 440 QD DCA2"
+    },
+    "inverter": {
+      "sku": "USE11400H-USSKBEZ8"
+    },
+    "optimizer": {
+      "sku": "U650"
+    },
+    "battery": {
+      "sku": "UBAT-10K1PS0B-03"
+    },
+    "gateway": {
+      "sku": "BI-EUSGN-03"
+    },
+    "racking": {
+      "sku": "185RLM1-US"
+    }
+  },
+  "blocked_skus": [],
+  "lines": [
+    {
+      "source_label": "Silfab SIL 440 QD DCA2",
+      "primary_sku": "SIL 440 QD DCA2",
+      "aliases": [
+        "Silfab 440",
+        "SIL 440",
+        "440W Silfab",
+        "Silfab 440 QD",
+        "Silfab module 440"
+      ],
+      "category": "module",
+      "preferred_alternates": []
+    },
+    {
+      "source_label": "SolarEdge SE11400H",
+      "primary_sku": "USE11400H-USSKBEZ8",
+      "aliases": [
+        "SolarEdge SE11400H",
+        "SE11400H",
+        "SE11400H-USSKBEZ8"
+      ],
+      "category": "inverter",
+      "preferred_alternates": []
+    },
+    {
+      "source_label": "SolarEdge U650 optimizer",
+      "primary_sku": "U650",
+      "aliases": [
+        "SolarEdge U650",
+        "U650 optimizer",
+        "SolarEdge optimizer"
+      ],
+      "category": "optimizer",
+      "preferred_alternates": []
+    },
+    {
+      "source_label": "SolarEdge 10kWh battery",
+      "primary_sku": "UBAT-10K1PS0B-03",
+      "aliases": [
+        "SolarEdge 10kWh",
+        "UBAT-10K1PS0B-03",
+        "SolarEdge battery"
+      ],
+      "category": "battery",
+      "preferred_alternates": []
+    },
+    {
+      "source_label": "SolarEdge gateway",
+      "primary_sku": "BI-EUSGN-03",
+      "aliases": [
+        "SolarEdge gateway",
+        "BI-EUSGN-03",
+        "SolarEdge BI gateway"
+      ],
+      "category": "gateway",
+      "preferred_alternates": []
+    },
+    {
+      "source_label": "Unirac NXT DOM rail",
+      "primary_sku": "185RLM1-US",
+      "aliases": [
+        "Unirac NXT",
+        "185RLM1-US",
+        "Unirac 185 rail",
+        "Unirac rail"
+      ],
+      "category": "racking",
+      "preferred_alternates": []
+    }
+  ]
+}

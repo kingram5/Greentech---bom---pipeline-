@@ -1,0 +1,3419 @@
+{
+  "summary": {
+    "total_orders": 31,
+    "fully_matched": 0,
+    "failed": 31,
+    "expand_bom_errors": 0,
+    "spec_gap_top_reasons": [],
+    "category_gap_top_reasons": [
+      {
+        "section": "racking",
+        "category": "attachment",
+        "status": "QTY_MISMATCH",
+        "count": 27
+      },
+      {
+        "section": "racking",
+        "category": "rail",
+        "status": "QTY_MISMATCH",
+        "count": 27
+      },
+      {
+        "section": "racking",
+        "category": "ground_lug",
+        "status": "QTY_MISMATCH",
+        "count": 26
+      },
+      {
+        "section": "racking",
+        "category": "mid_clamp",
+        "status": "QTY_MISMATCH",
+        "count": 26
+      },
+      {
+        "section": "panels",
+        "category": "module",
+        "status": "EXTRA_IN_MATH",
+        "count": 23
+      },
+      {
+        "section": "racking",
+        "category": "rail_bolt",
+        "status": "EXTRA_IN_MATH",
+        "count": 23
+      },
+      {
+        "section": "racking",
+        "category": "splice",
+        "status": "QTY_MISMATCH",
+        "count": 17
+      },
+      {
+        "section": "racking",
+        "category": "end_cap",
+        "status": "EXTRA_IN_MATH",
+        "count": 10
+      },
+      {
+        "section": "racking",
+        "category": "rail_bolt",
+        "status": "QTY_MISMATCH",
+        "count": 7
+      },
+      {
+        "section": "racking",
+        "category": "splice",
+        "status": "MISSING_FROM_MATH",
+        "count": 4
+      },
+      {
+        "section": "racking",
+        "category": "ground_lug",
+        "status": "EXTRA_IN_MATH",
+        "count": 4
+      },
+      {
+        "section": "racking",
+        "category": "mid_clamp",
+        "status": "EXTRA_IN_MATH",
+        "count": 4
+      },
+      {
+        "section": "racking",
+        "category": "attachment",
+        "status": "EXTRA_IN_MATH",
+        "count": 3
+      },
+      {
+        "section": "racking",
+        "category": "rail",
+        "status": "EXTRA_IN_MATH",
+        "count": 3
+      },
+      {
+        "section": "panels",
+        "category": "module",
+        "status": "QTY_MISMATCH",
+        "count": 2
+      }
+    ]
+  },
+  "orders": [
+    {
+      "order_number": "1063652",
+      "quote_number": "1063652",
+      "customer": "LUMINATE ENERGY LLC",
+      "job_name": "Malik Puryear",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "MATCH",
+            "expected_qty": 16,
+            "computed_qty": 16,
+            "expected_skus": [
+              "LONGI LR5-54HPB-410M"
+            ],
+            "computed_skus": [
+              "LONGI LR5-54HPB-410M"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 38,
+            "computed_qty": 36,
+            "expected_skus": [
+              "K2 4000300"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "end_cap",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 8,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-ENDCAP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 3,
+            "computed_qty": 2,
+            "expected_skus": [
+              "K2 4000006-H"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 38,
+            "computed_qty": 36,
+            "expected_skus": [
+              "K2 4000145-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 10,
+            "computed_qty": 12,
+            "expected_skus": [
+              "K2 4000819-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 38,
+            "computed_qty": 36,
+            "expected_skus": [
+              "K2 4000048"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "splice",
+            "status": "MISSING_FROM_MATH",
+            "expected_qty": 6,
+            "computed_qty": 0,
+            "expected_skus": [
+              "K2 4000051-US"
+            ],
+            "computed_skus": []
+          }
+        ]
+      },
+      "electrical_skus_skipped": [
+        "SQD DU222RBUP",
+        "EZSLR JB-1.2",
+        "PVLBL 05-520",
+        "MIL U5934XLBLG",
+        "MIL K5T"
+      ],
+      "unclassified_skus": []
+    },
+    {
+      "order_number": "1064053",
+      "quote_number": "1064053",
+      "customer": "LUMINATE ENERGY LLC",
+      "job_name": "Gary Thompson",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "MATCH",
+            "expected_qty": 9,
+            "computed_qty": 9,
+            "expected_skus": [
+              "LONGI LR5-54HPB-410M"
+            ],
+            "computed_skus": [
+              "LONGI LR5-54HPB-410M"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "MATCH",
+            "expected_qty": 20,
+            "computed_qty": 20,
+            "expected_skus": [
+              "K2 4000300"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "end_cap",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 4,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-ENDCAP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "MATCH",
+            "expected_qty": 1,
+            "computed_qty": 1,
+            "expected_skus": [
+              "K2 4000006-H"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "MATCH",
+            "expected_qty": 20,
+            "computed_qty": 20,
+            "expected_skus": [
+              "K2 4000145-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 5,
+            "computed_qty": 6,
+            "expected_skus": [
+              "K2 4000819-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "MATCH",
+            "expected_qty": 20,
+            "computed_qty": 20,
+            "expected_skus": [
+              "K2 4000048"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "splice",
+            "status": "MISSING_FROM_MATH",
+            "expected_qty": 4,
+            "computed_qty": 0,
+            "expected_skus": [
+              "K2 4000051-US"
+            ],
+            "computed_skus": []
+          }
+        ]
+      },
+      "electrical_skus_skipped": [
+        "SQD DU221RBUP",
+        "EZSLR JB-1.2",
+        "PVLBL 05-520"
+      ],
+      "unclassified_skus": [
+        "MIL U7043XLTGKKIL5T9W"
+      ]
+    },
+    {
+      "order_number": "1064077",
+      "quote_number": "1064077",
+      "customer": "LUMINATE ENERGY LLC",
+      "job_name": "Tracy Ramirez",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "MATCH",
+            "expected_qty": 8,
+            "computed_qty": 8,
+            "expected_skus": [
+              "LONGI LR5-54HPB-410M"
+            ],
+            "computed_skus": [
+              "LONGI LR5-54HPB-410M"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 20,
+            "computed_qty": 18,
+            "expected_skus": [
+              "K2 4000300"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "end_cap",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 4,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-ENDCAP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 2,
+            "computed_qty": 1,
+            "expected_skus": [
+              "K2 4000006-H"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 20,
+            "computed_qty": 18,
+            "expected_skus": [
+              "K2 4000145-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 5,
+            "computed_qty": 6,
+            "expected_skus": [
+              "K2 4000819-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 20,
+            "computed_qty": 18,
+            "expected_skus": [
+              "K2 4000048"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "splice",
+            "status": "MISSING_FROM_MATH",
+            "expected_qty": 2,
+            "computed_qty": 0,
+            "expected_skus": [
+              "K2 4000051-US"
+            ],
+            "computed_skus": []
+          }
+        ]
+      },
+      "electrical_skus_skipped": [
+        "SQD DU221RBUP",
+        "PVLBL 05-520",
+        "EZSLR JB-1.2"
+      ],
+      "unclassified_skus": []
+    },
+    {
+      "order_number": "1064140",
+      "quote_number": "1064140",
+      "customer": "LUMINATE ENERGY LLC",
+      "job_name": "Margaret McCarty",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "MATCH",
+            "expected_qty": 30,
+            "computed_qty": 30,
+            "expected_skus": [
+              "LONGI LR5-54HPB-410M"
+            ],
+            "computed_skus": [
+              "LONGI LR5-54HPB-410M"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 74,
+            "computed_qty": 70,
+            "expected_skus": [
+              "K2 4000300"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "end_cap",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 20,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-ENDCAP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 7,
+            "computed_qty": 5,
+            "expected_skus": [
+              "K2 4000006-H"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 74,
+            "computed_qty": 70,
+            "expected_skus": [
+              "K2 4000145-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "MATCH",
+            "expected_qty": 20,
+            "computed_qty": 20,
+            "expected_skus": [
+              "K2 4000819-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 74,
+            "computed_qty": 70,
+            "expected_skus": [
+              "K2 4000048"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "splice",
+            "status": "MISSING_FROM_MATH",
+            "expected_qty": 12,
+            "computed_qty": 0,
+            "expected_skus": [
+              "K2 4000051-US"
+            ],
+            "computed_skus": []
+          }
+        ]
+      },
+      "electrical_skus_skipped": [
+        "SERGT NOTICE",
+        "SQD DU222RBUP",
+        "PVLBL 05-520",
+        "EZSLR JB-1.2"
+      ],
+      "unclassified_skus": []
+    },
+    {
+      "order_number": "1115803",
+      "quote_number": "",
+      "customer": "",
+      "job_name": "",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 31,
+            "expected_skus": [],
+            "computed_skus": [
+              "QCELLS Q.PEAK DUO BLK ML-G10.C+ 410"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 60,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "end_cap",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 8,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-ENDCAP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 2,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 66,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 18,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 60,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [],
+      "unclassified_skus": []
+    },
+    {
+      "order_number": "1116114",
+      "quote_number": "",
+      "customer": "",
+      "job_name": "",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 24,
+            "expected_skus": [],
+            "computed_skus": [
+              "QCELLS Q.PEAK DUO BLK ML-G10.C+ 410"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 52,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "end_cap",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 12,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-ENDCAP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 3,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 54,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 14,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 52,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [],
+      "unclassified_skus": []
+    },
+    {
+      "order_number": "1128585",
+      "quote_number": "1128585",
+      "customer": "OMAR BERRIOS",
+      "job_name": "BERRIOS",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "MATCH",
+            "expected_qty": 18,
+            "computed_qty": 18,
+            "expected_skus": [
+              "JASOL JAM54S31-405/MR"
+            ],
+            "computed_skus": [
+              "JA SOLAR JAM54S31-405/MR"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 102,
+            "computed_qty": 36,
+            "expected_skus": [
+              "K2 4000300"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "end_cap",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 4,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-ENDCAP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 3,
+            "computed_qty": 1,
+            "expected_skus": [
+              "K2 4000006-H"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 30,
+            "computed_qty": 38,
+            "expected_skus": [
+              "K2 4000145"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 18,
+            "computed_qty": 10,
+            "expected_skus": [
+              "K2 4000051-T",
+              "K2 4000719"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 110,
+            "computed_qty": 36,
+            "expected_skus": [
+              "K2 4000048"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [
+        "EATON DG222NRB",
+        "LF FLNR040",
+        "TYTON 596-03945"
+      ],
+      "unclassified_skus": [
+        "K2 4000050-B",
+        "K2 4000629-H",
+        "K2 4000176",
+        "EZSLR JB-F.200",
+        "IDEAL BTC4/010",
+        "INTCN DK10N",
+        "INTCN DK10NC",
+        "HEYCO M3231GZB",
+        "MULTI 32.0017P0001-UR-10PK",
+        "MULTI 55000216-0010",
+        "ADVCA AL-11-50-0-C",
+        "TYTON 15100982"
+      ]
+    },
+    {
+      "order_number": "1129220",
+      "quote_number": "1129220",
+      "customer": "LUMINATE ENERGY LLC",
+      "job_name": "FRANCESSE CHERRY",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 22,
+            "computed_qty": 39,
+            "expected_skus": [
+              "QCELL Q.PEAK DUO BLK ML-G10.C+ 410"
+            ],
+            "computed_skus": [
+              "HANWHA Q.PEAK DUO BLK ML-G10+ 410"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 90,
+            "computed_qty": 82,
+            "expected_skus": [
+              "K2 4000300"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "end_cap",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 20,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-ENDCAP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 4,
+            "computed_qty": 5,
+            "expected_skus": [
+              "K2 4000006-H"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 52,
+            "computed_qty": 88,
+            "expected_skus": [
+              "K2 4000145"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 21,
+            "computed_qty": 24,
+            "expected_skus": [
+              "K2 4000051-T",
+              "K2 4000719"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 100,
+            "computed_qty": 82,
+            "expected_skus": [
+              "K2 4000048"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [
+        "EATON DG223NRB",
+        "LF FLNR080",
+        "TYTON 596-03945"
+      ],
+      "unclassified_skus": [
+        "K2 4000629-H",
+        "K2 4000176",
+        "EZSLR JB-F.200",
+        "IDEAL BTC4/010",
+        "INTCN DK10N",
+        "INTCN DK10NC",
+        "HEYCO M3231GZB",
+        "MULTI 32.0017P0001-UR-10PK",
+        "MULTI 55000216-0010",
+        "ADVCA AL-11-50-0-C",
+        "TYTON 15100982"
+      ]
+    },
+    {
+      "order_number": "1221963",
+      "quote_number": "1221963",
+      "customer": "LUMINATE ENERGY LLC",
+      "job_name": "EDDIE BROOKS",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "MATCH",
+            "expected_qty": 48,
+            "computed_qty": 48,
+            "expected_skus": [
+              "JASOL JAM54S31-405/MR"
+            ],
+            "computed_skus": [
+              "JA SOLAR JAM54S31-405/MR"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 158,
+            "computed_qty": 104,
+            "expected_skus": [
+              "K2 4000282"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "end_cap",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 16,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-ENDCAP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 12,
+            "computed_qty": 4,
+            "expected_skus": [
+              "K2 4000006-H"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 124,
+            "computed_qty": 104,
+            "expected_skus": [
+              "K2 4000145"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 48,
+            "computed_qty": 32,
+            "expected_skus": [
+              "K2 4000051-T",
+              "K2 4000719"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 158,
+            "computed_qty": 104,
+            "expected_skus": [
+              "K2 4000048"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [
+        "EATON BRP16L125R",
+        "EATON UTRS213CE",
+        "EZSLR JB-1.2",
+        "EATON DG223NRB",
+        "LF FLNR080"
+      ],
+      "unclassified_skus": [
+        "K2 4000310",
+        "K2 4000312",
+        "K2 4000176",
+        "EATON BR240",
+        "NSI IPCS4002"
+      ]
+    },
+    {
+      "order_number": "1230224",
+      "quote_number": "",
+      "customer": "",
+      "job_name": "",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 31,
+            "expected_skus": [],
+            "computed_skus": [
+              "JA SOLAR JAM54S31-405/MR"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 70,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "end_cap",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 16,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-ENDCAP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 4,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 70,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 22,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 70,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [],
+      "unclassified_skus": []
+    },
+    {
+      "order_number": "5013167",
+      "quote_number": "5013167",
+      "customer": "RENEWABLE ENERGY BROKERS",
+      "job_name": "",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 33,
+            "computed_qty": 36,
+            "expected_skus": [
+              "SILFB SIL 440 QD DCA2"
+            ],
+            "computed_skus": [
+              "SILFAB SOL SIL440QD-DCA2"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 87,
+            "computed_qty": 56,
+            "expected_skus": [
+              "IRIDG QM-HUG-01-M1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "end_clamp",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 44,
+            "computed_qty": 16,
+            "expected_skus": [
+              "IRIDG UFO-END-01-B1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ENDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 4,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 64,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 30,
+            "computed_qty": 24,
+            "expected_skus": [
+              "IRIDG XR-10-168M-US",
+              "IRIDG XR10-BOSS-01-M1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 87,
+            "computed_qty": 24,
+            "expected_skus": [
+              "IRIDG BHW-TB-03-A1"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "splice",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 16,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-SPLICE"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [],
+      "unclassified_skus": [
+        "ENP CELLMODEM-07-NA-05",
+        "ENP Q-TERM-10",
+        "IRIDG UFO-CL-01-B1",
+        "IRIDG HW-RD1430-01-M1",
+        "IRIDG XR-LUG-04-A1",
+        "SQD HOM220",
+        "SQD HOM215",
+        "EZSLR JB-F.100",
+        "HEYCO M3234",
+        "BPT 102S"
+      ]
+    },
+    {
+      "order_number": "Alexe Perez",
+      "quote_number": "5013789",
+      "customer": "DAWN TO DUSK SOLAR",
+      "job_name": "ALEXE PEREZ",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 18,
+            "expected_skus": [],
+            "computed_skus": [
+              "AMPS_410P_54BB"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 46,
+            "computed_qty": 36,
+            "expected_skus": [
+              "UNIRC SHBUTYLM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 14,
+            "computed_qty": 1,
+            "expected_skus": [
+              "UNIRC NULGMLP1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 46,
+            "computed_qty": 38,
+            "expected_skus": [
+              "UNIRC CCLAMPD1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 12,
+            "computed_qty": 10,
+            "expected_skus": [
+              "UNIRC 185RLM1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 10,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "splice",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 6,
+            "computed_qty": 8,
+            "expected_skus": [
+              "UNIRC RLSPLCM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-SPLICE"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [],
+      "unclassified_skus": []
+    },
+    {
+      "order_number": "Brenda Molina",
+      "quote_number": "5013777",
+      "customer": "DAWN TO DUSK SOLAR",
+      "job_name": "BRENDA MOLINA",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 12,
+            "expected_skus": [],
+            "computed_skus": [
+              "AMPS-410P-54BB"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 166,
+            "computed_qty": 26,
+            "expected_skus": [
+              "UNIRC SHBUTYLM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 54,
+            "computed_qty": 1,
+            "expected_skus": [
+              "UNIRC NULGMLP1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 166,
+            "computed_qty": 26,
+            "expected_skus": [
+              "UNIRC CCLAMPD1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 46,
+            "computed_qty": 6,
+            "expected_skus": [
+              "UNIRC 185RLM1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 6,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "splice",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 20,
+            "computed_qty": 4,
+            "expected_skus": [
+              "UNIRC RLSPLCM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-SPLICE"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [],
+      "unclassified_skus": []
+    },
+    {
+      "order_number": "David Martin",
+      "quote_number": "5013124",
+      "customer": "DAWN TO DUSK SOLAR",
+      "job_name": "DAVID MARTIN",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 67,
+            "expected_skus": [],
+            "computed_skus": [
+              "AMPS-410P-54BB"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 104,
+            "computed_qty": 136,
+            "expected_skus": [
+              "UNIRC SHBUTYLM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 32,
+            "computed_qty": 3,
+            "expected_skus": [
+              "UNIRC NULGMLP1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 104,
+            "computed_qty": 140,
+            "expected_skus": [
+              "UNIRC CCLAMPD1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 28,
+            "computed_qty": 36,
+            "expected_skus": [
+              "UNIRC 185RLM1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 36,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "splice",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 12,
+            "computed_qty": 30,
+            "expected_skus": [
+              "UNIRC RLSPLCM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-SPLICE"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [],
+      "unclassified_skus": []
+    },
+    {
+      "order_number": "Felicia Weick",
+      "quote_number": "5012224",
+      "customer": "DAWN TO DUSK SOLAR",
+      "job_name": "FELICIA RENEE WEICK",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 34,
+            "expected_skus": [],
+            "computed_skus": [
+              "AMPS-410P-54BB"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 98,
+            "computed_qty": 72,
+            "expected_skus": [
+              "UNIRC SHBUTYLM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 33,
+            "computed_qty": 3,
+            "expected_skus": [
+              "UNIRC NULGMLP1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 98,
+            "computed_qty": 74,
+            "expected_skus": [
+              "UNIRC CCLAMPD1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 28,
+            "computed_qty": 20,
+            "expected_skus": [
+              "UNIRC 185RLM1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 20,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "splice",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 12,
+            "computed_qty": 14,
+            "expected_skus": [
+              "UNIRC RLSPLCM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-SPLICE"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [],
+      "unclassified_skus": []
+    },
+    {
+      "order_number": "Ferron Rushion",
+      "quote_number": "5013787",
+      "customer": "DAWN TO DUSK SOLAR",
+      "job_name": "FERRON RUSHION",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 37,
+            "expected_skus": [],
+            "computed_skus": [
+              "AMPS-410P-54BB"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 90,
+            "computed_qty": 72,
+            "expected_skus": [
+              "UNIRC SHBUTYLM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 27,
+            "computed_qty": 1,
+            "expected_skus": [
+              "UNIRC NULGMLP1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 90,
+            "computed_qty": 76,
+            "expected_skus": [
+              "UNIRC CCLAMPD1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 24,
+            "computed_qty": 20,
+            "expected_skus": [
+              "UNIRC 185RLM1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 20,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "splice",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 16,
+            "computed_qty": 18,
+            "expected_skus": [
+              "UNIRC RLSPLCM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-SPLICE"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [],
+      "unclassified_skus": []
+    },
+    {
+      "order_number": "George Sheppard",
+      "quote_number": "5013785",
+      "customer": "DAWN TO DUSK SOLAR",
+      "job_name": "GEORGE SHEPHERD",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 25,
+            "expected_skus": [],
+            "computed_skus": [
+              "AMPS-410P-54BB"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 62,
+            "computed_qty": 50,
+            "expected_skus": [
+              "UNIRC SHBUTYLM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 19,
+            "computed_qty": 1,
+            "expected_skus": [
+              "UNIRC NULGMLP1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 62,
+            "computed_qty": 52,
+            "expected_skus": [
+              "UNIRC CCLAMPD1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 16,
+            "computed_qty": 14,
+            "expected_skus": [
+              "UNIRC 185RLM1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 14,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "splice",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 10,
+            "computed_qty": 12,
+            "expected_skus": [
+              "UNIRC RLSPLCM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-SPLICE"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [],
+      "unclassified_skus": []
+    },
+    {
+      "order_number": "Jennifer Stanhope",
+      "quote_number": "5012931",
+      "customer": "DAWN TO DUSK SOLAR",
+      "job_name": "JENNIFER STANDHOPE",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 4,
+            "expected_skus": [],
+            "computed_skus": [
+              "AMPS-410P-54BB"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 114,
+            "computed_qty": 10,
+            "expected_skus": [
+              "UNIRC SHBUTYLM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 37,
+            "computed_qty": 1,
+            "expected_skus": [
+              "UNIRC NULGMLP1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 110,
+            "computed_qty": 10,
+            "expected_skus": [
+              "UNIRC CCLAMPD1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 30,
+            "computed_qty": 2,
+            "expected_skus": [
+              "UNIRC 185RLM1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 2,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "splice",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 10,
+            "computed_qty": 0,
+            "expected_skus": [
+              "UNIRC RLSPLCM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-SPLICE"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [],
+      "unclassified_skus": []
+    },
+    {
+      "order_number": "Jerad Temple",
+      "quote_number": "5013780",
+      "customer": "DAWN TO DUSK SOLAR",
+      "job_name": "JERAD TEMPLE",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 45,
+            "expected_skus": [],
+            "computed_skus": [
+              "AMPS-410P-54BB"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 176,
+            "computed_qty": 88,
+            "expected_skus": [
+              "UNIRC SHBUTYLM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 54,
+            "computed_qty": 1,
+            "expected_skus": [
+              "UNIRC NULGMLP1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 148,
+            "computed_qty": 92,
+            "expected_skus": [
+              "UNIRC CCLAMPD1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 40,
+            "computed_qty": 22,
+            "expected_skus": [
+              "UNIRC 185RLM1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 22,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "splice",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 8,
+            "computed_qty": 20,
+            "expected_skus": [
+              "UNIRC RLSPLCM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-SPLICE"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [],
+      "unclassified_skus": []
+    },
+    {
+      "order_number": "Joseph Robinson",
+      "quote_number": "5013784",
+      "customer": "DAWN TO DUSK SOLAR",
+      "job_name": "JOSEPH ROBINSON",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 21,
+            "expected_skus": [],
+            "computed_skus": [
+              "AMPS-410P-54BB"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 154,
+            "computed_qty": 42,
+            "expected_skus": [
+              "UNIRC SHBUTYLM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 35,
+            "computed_qty": 1,
+            "expected_skus": [
+              "UNIRC NULGMLP1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 108,
+            "computed_qty": 44,
+            "expected_skus": [
+              "UNIRC CCLAMPD1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 38,
+            "computed_qty": 12,
+            "expected_skus": [
+              "UNIRC 185RLM1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 12,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "splice",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 24,
+            "computed_qty": 10,
+            "expected_skus": [
+              "UNIRC RLSPLCM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-SPLICE"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [],
+      "unclassified_skus": []
+    },
+    {
+      "order_number": "Lori Franklin",
+      "quote_number": "5013774",
+      "customer": "DAWN TO DUSK SOLAR",
+      "job_name": "LORI FRANKLIN",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 18,
+            "expected_skus": [],
+            "computed_skus": [
+              "AMPS-410P-54BB"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 86,
+            "computed_qty": 36,
+            "expected_skus": [
+              "UNIRC SHBUTYLM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 17,
+            "computed_qty": 1,
+            "expected_skus": [
+              "UNIRC NULGMLP1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 86,
+            "computed_qty": 38,
+            "expected_skus": [
+              "UNIRC CCLAMPD1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 22,
+            "computed_qty": 10,
+            "expected_skus": [
+              "UNIRC 185RLM1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 10,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "splice",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 14,
+            "computed_qty": 8,
+            "expected_skus": [
+              "UNIRC RLSPLCM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-SPLICE"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [],
+      "unclassified_skus": []
+    },
+    {
+      "order_number": "Lucas Andrew",
+      "quote_number": "5013524",
+      "customer": "DAWN TO DUSK SOLAR",
+      "job_name": "LUCAS ANDREW",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 30,
+            "expected_skus": [],
+            "computed_skus": [
+              "AMPS-410P-54BB"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 94,
+            "computed_qty": 66,
+            "expected_skus": [
+              "UNIRC SHBUTYLM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 32,
+            "computed_qty": 4,
+            "expected_skus": [
+              "UNIRC NULGMLP1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 88,
+            "computed_qty": 68,
+            "expected_skus": [
+              "UNIRC CCLAMPD1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 24,
+            "computed_qty": 16,
+            "expected_skus": [
+              "UNIRC 185RLM1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 16,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "splice",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 6,
+            "computed_qty": 8,
+            "expected_skus": [
+              "UNIRC RLSPLCM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-SPLICE"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [],
+      "unclassified_skus": []
+    },
+    {
+      "order_number": "Mark Hill",
+      "quote_number": "5011970",
+      "customer": "DAWN TO DUSK SOLAR",
+      "job_name": "MARK HILL",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 39,
+            "expected_skus": [],
+            "computed_skus": [
+              "AMPS-410P-54BB"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 98,
+            "computed_qty": 80,
+            "expected_skus": [
+              "UNIRC SHBUTYLM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 30,
+            "computed_qty": 2,
+            "expected_skus": [
+              "UNIRC NULGMLP1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 98,
+            "computed_qty": 82,
+            "expected_skus": [
+              "UNIRC CCLAMPD1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 26,
+            "computed_qty": 20,
+            "expected_skus": [
+              "UNIRC 185RLM1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 20,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "splice",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 14,
+            "computed_qty": 16,
+            "expected_skus": [
+              "UNIRC RLSPLCM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-SPLICE"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [],
+      "unclassified_skus": [
+        "UNIRC 003251W",
+        "UNIRC ENDCAPD1"
+      ]
+    },
+    {
+      "order_number": "Martha Castro",
+      "quote_number": "5013782",
+      "customer": "DAWN TO DUSK SOLAR",
+      "job_name": "MARTHA CASTRO",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 8,
+            "expected_skus": [],
+            "computed_skus": [
+              "AMPS-410P-54BB"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 72,
+            "computed_qty": 20,
+            "expected_skus": [
+              "UNIRC SHBUTYLM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 24,
+            "computed_qty": 2,
+            "expected_skus": [
+              "UNIRC NULGMLP1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 70,
+            "computed_qty": 20,
+            "expected_skus": [
+              "UNIRC CCLAMPD1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 18,
+            "computed_qty": 4,
+            "expected_skus": [
+              "UNIRC 185RLM1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 4,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "splice",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 6,
+            "computed_qty": 0,
+            "expected_skus": [
+              "UNIRC RLSPLCM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-SPLICE"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [],
+      "unclassified_skus": []
+    },
+    {
+      "order_number": "Reba Athey",
+      "quote_number": "5013776",
+      "customer": "DAWN TO DUSK",
+      "job_name": "REBA ATHEY",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 46,
+            "expected_skus": [],
+            "computed_skus": [
+              "AMPS-410P-54BB"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 122,
+            "computed_qty": 90,
+            "expected_skus": [
+              "UNIRC SHBUTYLM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 36,
+            "computed_qty": 1,
+            "expected_skus": [
+              "UNIRC NULGMLP1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 122,
+            "computed_qty": 94,
+            "expected_skus": [
+              "UNIRC CCLAMPD1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 34,
+            "computed_qty": 24,
+            "expected_skus": [
+              "UNIRC 185RLM1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 24,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "splice",
+            "status": "MATCH",
+            "expected_qty": 22,
+            "computed_qty": 22,
+            "expected_skus": [
+              "UNIRC RLSPLCM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-SPLICE"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [],
+      "unclassified_skus": []
+    },
+    {
+      "order_number": "Ryan Warren",
+      "quote_number": "5013551",
+      "customer": "DAWN TO DUSK SOLAR",
+      "job_name": "RYAN WARREN",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 21,
+            "expected_skus": [],
+            "computed_skus": [
+              "AMPS-410P-54BB"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 52,
+            "computed_qty": 44,
+            "expected_skus": [
+              "UNIRC SHBUTYLM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 18,
+            "computed_qty": 2,
+            "expected_skus": [
+              "UNIRC NULGMLP1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 52,
+            "computed_qty": 46,
+            "expected_skus": [
+              "UNIRC CCLAMPD1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 14,
+            "computed_qty": 12,
+            "expected_skus": [
+              "UNIRC 185RLM1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 12,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "splice",
+            "status": "MATCH",
+            "expected_qty": 8,
+            "computed_qty": 8,
+            "expected_skus": [
+              "UNIRC RLSPLCM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-SPLICE"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [],
+      "unclassified_skus": []
+    },
+    {
+      "order_number": "Scott Downie",
+      "quote_number": "5013786",
+      "customer": "DAWN TO DUSK SOLAR",
+      "job_name": "SCOTT DOWNIE",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 2,
+            "expected_skus": [],
+            "computed_skus": [
+              "AMPS-410P-54BB"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 104,
+            "computed_qty": 6,
+            "expected_skus": [
+              "UNIRC SHBUTYLM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 34,
+            "computed_qty": 1,
+            "expected_skus": [
+              "UNIRC NULGMLP1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 102,
+            "computed_qty": 6,
+            "expected_skus": [
+              "UNIRC CCLAMPD1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 26,
+            "computed_qty": 2,
+            "expected_skus": [
+              "UNIRC 185RLM1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 2,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "splice",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 8,
+            "computed_qty": 0,
+            "expected_skus": [
+              "UNIRC RLSPLCM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-SPLICE"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [],
+      "unclassified_skus": []
+    },
+    {
+      "order_number": "Stanley Wilson",
+      "quote_number": "5013164",
+      "customer": "DAWN TO DUSK SOLAR",
+      "job_name": "STANLEY WILSON",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 59,
+            "expected_skus": [],
+            "computed_skus": [
+              "AMPS-410P-54BB"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 144,
+            "computed_qty": 128,
+            "expected_skus": [
+              "UNIRC SHBUTYLM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 45,
+            "computed_qty": 6,
+            "expected_skus": [
+              "UNIRC NULGMLP1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 132,
+            "computed_qty": 130,
+            "expected_skus": [
+              "UNIRC CCLAMPD1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 36,
+            "computed_qty": 34,
+            "expected_skus": [
+              "UNIRC 185RLM1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 34,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "splice",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 6,
+            "computed_qty": 22,
+            "expected_skus": [
+              "UNIRC RLSPLCM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-SPLICE"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [],
+      "unclassified_skus": []
+    },
+    {
+      "order_number": "Stuart Fabian",
+      "quote_number": "5013788",
+      "customer": "DAWN TO DUSK SOLAR",
+      "job_name": "STUART FABIAN",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 47,
+            "expected_skus": [],
+            "computed_skus": [
+              "AMPS-410P-54BB"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 154,
+            "computed_qty": 104,
+            "expected_skus": [
+              "UNIRC SHBUTYLM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 35,
+            "computed_qty": 5,
+            "expected_skus": [
+              "UNIRC NULGMLP1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 106,
+            "computed_qty": 104,
+            "expected_skus": [
+              "UNIRC CCLAMPD1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 40,
+            "computed_qty": 28,
+            "expected_skus": [
+              "UNIRC 185RLM1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 28,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "splice",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 26,
+            "computed_qty": 18,
+            "expected_skus": [
+              "UNIRC RLSPLCM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-SPLICE"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [],
+      "unclassified_skus": []
+    },
+    {
+      "order_number": "Tammy Borden",
+      "quote_number": "5013790",
+      "customer": "DAWN TO DUSK SOLAR",
+      "job_name": "TAMMY BORDEN",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 9,
+            "expected_skus": [],
+            "computed_skus": [
+              "AMPS_410P_54BB"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 50,
+            "computed_qty": 20,
+            "expected_skus": [
+              "UNIRC SHBUTYLM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 16,
+            "computed_qty": 1,
+            "expected_skus": [
+              "UNIRC NULGMLP1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 48,
+            "computed_qty": 20,
+            "expected_skus": [
+              "UNIRC CCLAMPD1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 12,
+            "computed_qty": 6,
+            "expected_skus": [
+              "UNIRC 185RLM1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 6,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "splice",
+            "status": "MATCH",
+            "expected_qty": 4,
+            "computed_qty": 4,
+            "expected_skus": [
+              "UNIRC RLSPLCM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-SPLICE"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [],
+      "unclassified_skus": []
+    },
+    {
+      "order_number": "Wanoka Ramos",
+      "quote_number": "5012422",
+      "customer": "DAWN TO DUSK SOLAR",
+      "job_name": "WANOKA RAMOS",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 48,
+            "expected_skus": [],
+            "computed_skus": [
+              "AMPS-410P-54BB"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 154,
+            "computed_qty": 100,
+            "expected_skus": [
+              "UNIRC SHBUTYLM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 47,
+            "computed_qty": 3,
+            "expected_skus": [
+              "UNIRC NULGMLP1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 154,
+            "computed_qty": 102,
+            "expected_skus": [
+              "UNIRC CCLAMPD1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 40,
+            "computed_qty": 26,
+            "expected_skus": [
+              "UNIRC 185RLM1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 26,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "splice",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 26,
+            "computed_qty": 20,
+            "expected_skus": [
+              "UNIRC RLSPLCM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-SPLICE"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [],
+      "unclassified_skus": []
+    }
+  ]
+}

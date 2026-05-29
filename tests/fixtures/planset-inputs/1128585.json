@@ -1,0 +1,21 @@
+{
+  "order_number": "1128585",
+  "customer_slug": "luminate-energy",
+  "panel_sku": "JA SOLAR JAM54S31-405/MR",
+  "panel_wattage": 405,
+  "panel_dimensions_in": {"length": 67.80, "width": 44.65},
+  "row_groups": [
+    {"orientation": "portrait", "rows": 1, "panels_per_row": 18, "roof_id": "R1"}
+  ],
+  "inverter_system": "tesla_string",
+  "inverter_model": "TESLA 7600 (1538000-XX-Y)",
+  "racking_mfr": "k2_crossrail_deck",
+  "battery_target_kwh": 0,
+  "planset_explicit_quantities": {
+    "total_attachments": 102,
+    "rsd_count": 6,
+    "string_count": 1,
+    "modules_per_string": 18
+  },
+  "_notes": "Berrios Residence Tamarac FL, 1 roof 3 deg tilt 180 az (rolled comp, low-slope). 18 JA Solar 405W panels. Tesla 7600 string inverter. K2 SPLICEFOOT XL (DECK MOUNT) — note: low-slope roof uses tighter 16in attachment spacing (vs 48in typical), explains 102 attachments for 18 modules. Possibly 4 lag screws per attachment per planset. FL high wind zone (170 mph) drives the spec."
+}

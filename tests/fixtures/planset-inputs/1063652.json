@@ -1,0 +1,27 @@
+{
+  "order_number": "1063652",
+  "customer_slug": "luminate-energy",
+  "panel_sku": "LONGI LR5-54HPB-410M",
+  "panel_wattage": 410,
+  "panel_dimensions_in": {"length": 67.80, "width": 44.65},
+  "row_groups": [
+    {"orientation": "portrait", "rows": 1, "panels_per_row": 5, "roof_id": "R1", "band": "top-left"},
+    {"orientation": "portrait", "rows": 1, "panels_per_row": 3, "roof_id": "R1", "band": "top-right"},
+    {"orientation": "portrait", "rows": 1, "panels_per_row": 8, "roof_id": "R1", "band": "bottom"}
+  ],
+  "inverter_system": "tesla_string",
+  "inverter_model": "TESLA 7600",
+  "racking_mfr": "k2_crossrail",
+  "battery_target_kwh": 0,
+  "ac_disconnect_required": true,
+  "junction_box_required": true,
+  "label_kit_required": true,
+  "meter_socket_required": true,
+  "planset_explicit_quantities": {
+    "total_attachments": 38,
+    "rsd_count": 6,
+    "string_count": 2,
+    "modules_per_string": 8
+  },
+  "_notes": "Extraction source: 1063652 PLANSET.pdf pages 3-8. System size: 6.560kW DC / 7.600kW AC. 1 roof, 10deg tilt, 155deg azimuth. Layout assumed 2x8 portrait based on string config; actual planset attachment plan shows 38 total attachments which doesn't cleanly match 2x8 portrait calculation in current spec — flagged for harness diff."
+}

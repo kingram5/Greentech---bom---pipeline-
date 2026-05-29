@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "description": "Global flashing-SKU -> deck-screw bundle mapping. Source: Kyle, 2026-05-21. Manufacturer-level data (not customer-specific). Loaded by the resolver as a global lookup when expanding a flashing line item.",
+    "version": "2026-05-21",
+    "source": "kyle-direct"
+  },
+  "bundles": [
+    {
+      "flashing_sku": "004BUTYLM-US",
+      "manufacturer": "Unirac",
+      "screw_sku": "HW-RD1430-01-M1",
+      "qty_per_flashing": 4
+    },
+    {
+      "flashing_sku": "PIF2-BDT-US",
+      "manufacturer": "Pegasus",
+      "screw_sku": "PF-DRW85",
+      "qty_per_flashing": 3
+    },
+    {
+      "flashing_sku": "QM-HUG-01-M1-US",
+      "manufacturer": "IronRidge",
+      "screw_sku": "HW-RD1430-01-M1",
+      "qty_per_flashing": 6
+    }
+  ]
+}

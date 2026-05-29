@@ -1,0 +1,81 @@
+{
+  "customer": "Solar Time",
+  "customer_id": "solar-time",
+  "version": "2026-05-01T00:00:00Z",
+  "category_defaults": {
+    "module": {
+      "sku": "REC460AA PURE-RX"
+    },
+    "mlpe": {
+      "sku": "1879359-15-X"
+    },
+    "battery": {
+      "sku": "1707000-21-Y"
+    },
+    "gateway": {
+      "sku": "1841000-01-Y"
+    },
+    "racking": {
+      "sku": "185RLM1-US"
+    }
+  },
+  "blocked_skus": [],
+  "lines": [
+    {
+      "source_label": "REC460AA PURE-RX",
+      "primary_sku": "REC460AA PURE-RX",
+      "aliases": [
+        "REC 460",
+        "REC460",
+        "REC460AA PURE-RX"
+      ],
+      "category": "module",
+      "preferred_alternates": []
+    },
+    {
+      "source_label": "Tesla MCI 1879359-15-X",
+      "primary_sku": "1879359-15-X",
+      "aliases": [
+        "Tesla MCI",
+        "MCI 1879359-15-X",
+        "Tesla MCI 1879359"
+      ],
+      "category": "mlpe",
+      "preferred_alternates": []
+    },
+    {
+      "source_label": "Tesla Powerwall 3",
+      "primary_sku": "1707000-21-Y",
+      "aliases": [
+        "Tesla PW3",
+        "Powerwall 3",
+        "PW3"
+      ],
+      "category": "battery",
+      "preferred_alternates": []
+    },
+    {
+      "source_label": "Tesla Gateway 3",
+      "primary_sku": "1841000-01-Y",
+      "aliases": [
+        "Tesla Gateway 3",
+        "Gateway 3",
+        "Tesla GW3"
+      ],
+      "category": "gateway",
+      "preferred_alternates": []
+    },
+    {
+      "source_label": "Unirac NXT DOM rail",
+      "primary_sku": "185RLM1-US",
+      "aliases": [
+        "Unirac NXT",
+        "185RLM1-US",
+        "Unirac 185 rail",
+        "Unirac rail"
+      ],
+      "category": "racking",
+      "preferred_alternates": []
+    }
+  ]
+}

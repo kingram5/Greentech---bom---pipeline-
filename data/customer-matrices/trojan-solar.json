@@ -1,0 +1,122 @@
+{
+  "customer": "Trojan Solar",
+  "customer_id": "trojan-solar",
+  "version": "2026-05-01T00:00:00Z",
+  "category_defaults": {
+    "module": {
+      "sku": "Q.PEAKDUOBLKML-G10.C1+/AC410"
+    },
+    "battery": {
+      "sku": "1707000-21-Y"
+    },
+    "gateway": {
+      "sku": "1841000-01-Y"
+    },
+    "bos": {
+      "sku": "SPCD-00001"
+    },
+    "racking": {
+      "sku": "185RLM1-US"
+    }
+  },
+  "blocked_skus": [],
+  "lines": [
+    {
+      "source_label": "QCell Q.PEAKDUOBLKML-G10.C1+/AC410",
+      "primary_sku": "Q.PEAKDUOBLKML-G10.C1+/AC410",
+      "aliases": [
+        "QCell AC 410",
+        "Qcell AC 410",
+        "AC410",
+        "Q.PEAKDUOBLKML-G10.C1+/AC410"
+      ],
+      "category": "module",
+      "preferred_alternates": []
+    },
+    {
+      "source_label": "Tesla Powerwall 3",
+      "primary_sku": "1707000-21-Y",
+      "aliases": [
+        "Tesla PW3",
+        "Powerwall 3",
+        "PW3"
+      ],
+      "category": "battery",
+      "preferred_alternates": []
+    },
+    {
+      "source_label": "Tesla Gateway 3",
+      "primary_sku": "1841000-01-Y",
+      "aliases": [
+        "Tesla Gateway 3",
+        "Gateway 3",
+        "Tesla GW3"
+      ],
+      "category": "gateway",
+      "preferred_alternates": []
+    },
+    {
+      "source_label": "QCell AC accessory combiner",
+      "primary_sku": "SPCD-00001",
+      "aliases": [
+        "Q.HOME 80",
+        "SPCD-00001",
+        "QCell AC combiner"
+      ],
+      "category": "bos",
+      "preferred_alternates": []
+    },
+    {
+      "source_label": "QCell AC LTE modem",
+      "primary_sku": "SBED-00046",
+      "aliases": [
+        "LTE modem",
+        "SBED-00046"
+      ],
+      "category": "bos",
+      "preferred_alternates": []
+    },
+    {
+      "source_label": "QCell AC cable long",
+      "primary_sku": "SBED-00048",
+      "aliases": [
+        "AC cable long",
+        "SBED-00048"
+      ],
+      "category": "bos",
+      "preferred_alternates": []
+    },
+    {
+      "source_label": "QCell AC connector set",
+      "primary_sku": "SBED-00051",
+      "aliases": [
+        "AC connector set",
+        "SBED-00051"
+      ],
+      "category": "bos",
+      "preferred_alternates": []
+    },
+    {
+      "source_label": "QCell AC cable end cap",
+      "primary_sku": "SBED-00052",
+      "aliases": [
+        "AC cable end cap",
+        "SBED-00052"
+      ],
+      "category": "bos",
+      "preferred_alternates": []
+    },
+    {
+      "source_label": "Unirac NXT DOM rail",
+      "primary_sku": "185RLM1-US",
+      "aliases": [
+        "Unirac NXT",
+        "185RLM1-US",
+        "Unirac 185 rail",
+        "Unirac rail"
+      ],
+      "category": "racking",
+      "preferred_alternates": []
+    }
+  ]
+}

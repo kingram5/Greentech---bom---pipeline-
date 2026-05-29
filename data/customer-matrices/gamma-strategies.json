@@ -1,0 +1,134 @@
+{
+  "customer": "Gamma Strategies",
+  "customer_id": "gamma-strategies",
+  "version": "2026-05-01T00:00:00Z",
+  "category_defaults": {
+    "module": {
+      "sku": "SIL 440 QD DCA2"
+    },
+    "mlpe": {
+      "sku": "IQ8HC-72-M-DOM-US"
+    },
+    "battery": {
+      "sku": "B10C-NC-0708-O-DOM"
+    },
+    "gateway": {
+      "sku": "1841000-01-Y"
+    },
+    "racking": {
+      "sku": "185RLM1-US"
+    },
+    "inverter": {
+      "sku": "IQ8HC-72-M-DOM-US"
+    }
+  },
+  "blocked_skus": [],
+  "lines": [
+    {
+      "source_label": "Longi LR5-54HPB-410M",
+      "primary_sku": "LR5-54HPB-410M",
+      "aliases": [
+        "Longi 410",
+        "Longi LR5 410",
+        "LR5-54HPB-410M"
+      ],
+      "category": "module",
+      "preferred_alternates": [],
+      "notes": "Legacy May side; 2 jobs/mo in forecast."
+    },
+    {
+      "source_label": "Tesla MCI 1879359-15-X",
+      "primary_sku": "1879359-15-X",
+      "aliases": [
+        "Tesla MCI",
+        "MCI 1879359-15-X",
+        "Tesla MCI 1879359"
+      ],
+      "category": "mlpe",
+      "preferred_alternates": []
+    },
+    {
+      "source_label": "Tesla Powerwall 3",
+      "primary_sku": "1707000-21-Y",
+      "aliases": [
+        "Tesla PW3",
+        "Powerwall 3",
+        "PW3"
+      ],
+      "category": "battery",
+      "preferred_alternates": []
+    },
+    {
+      "source_label": "Tesla Gateway 3",
+      "primary_sku": "1841000-01-Y",
+      "aliases": [
+        "Tesla Gateway 3",
+        "Gateway 3",
+        "Tesla GW3"
+      ],
+      "category": "gateway",
+      "preferred_alternates": []
+    },
+    {
+      "source_label": "Silfab SIL 440 QD DCA2",
+      "primary_sku": "SIL 440 QD DCA2",
+      "aliases": [
+        "Silfab 440",
+        "SIL 440",
+        "440W Silfab",
+        "Silfab 440 QD",
+        "Silfab module 440"
+      ],
+      "category": "module",
+      "preferred_alternates": []
+    },
+    {
+      "source_label": "Enphase IQ8HC-72-M-DOM-US",
+      "primary_sku": "IQ8HC-72-M-DOM-US",
+      "aliases": [
+        "Enphase IQ8HC",
+        "IQ8HC",
+        "IQ8HC micro",
+        "Enphase 72-M DOM micro"
+      ],
+      "category": "mlpe",
+      "preferred_alternates": []
+    },
+    {
+      "source_label": "Enphase 10C kit",
+      "primary_sku": "B10C-NC-0708-O-DOM",
+      "aliases": [
+        "Enphase 10C",
+        "B10C",
+        "10C battery",
+        "Enphase battery kit"
+      ],
+      "category": "battery",
+      "preferred_alternates": []
+    },
+    {
+      "source_label": "Unirac NXT DOM rail",
+      "primary_sku": "185RLM1-US",
+      "aliases": [
+        "Unirac NXT",
+        "185RLM1-US",
+        "Unirac 185 rail",
+        "Unirac rail"
+      ],
+      "category": "racking",
+      "preferred_alternates": []
+    },
+    {
+      "source_label": "K2 system",
+      "primary_sku": "K2 system",
+      "aliases": [
+        "K2",
+        "K2 system",
+        "K2 racking"
+      ],
+      "category": "racking",
+      "preferred_alternates": [],
+      "notes": "Forecast names K2 racking pack but does not enumerate a SKU; placeholder preserved for resolver coverage."
+    }
+  ]
+}

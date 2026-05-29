@@ -1,0 +1,743 @@
+{
+  "summary": {
+    "total_orders": 4,
+    "fully_matched": 0,
+    "failed": 4,
+    "expand_bom_errors": 0,
+    "spec_gap_top_reasons": [],
+    "category_gap_top_reasons": [
+      {
+        "section": "racking",
+        "category": "attachment",
+        "status": "QTY_MISMATCH",
+        "count": 3
+      },
+      {
+        "section": "racking",
+        "category": "deck_screw",
+        "status": "QTY_MISMATCH",
+        "count": 2
+      },
+      {
+        "section": "racking",
+        "category": "rail",
+        "status": "QTY_MISMATCH",
+        "count": 2
+      },
+      {
+        "section": "racking",
+        "category": "rail_bolt",
+        "status": "QTY_MISMATCH",
+        "count": 2
+      },
+      {
+        "section": "racking",
+        "category": "splice",
+        "status": "QTY_MISMATCH",
+        "count": 2
+      },
+      {
+        "section": "racking",
+        "category": "ground_lug",
+        "status": "QTY_MISMATCH",
+        "count": 2
+      },
+      {
+        "section": "inverter",
+        "category": "microinverter",
+        "status": "QTY_MISMATCH",
+        "count": 1
+      },
+      {
+        "section": "inverter",
+        "category": "q_cable",
+        "status": "QTY_MISMATCH",
+        "count": 1
+      },
+      {
+        "section": "inverter",
+        "category": "q_term_cap",
+        "status": "QTY_MISMATCH",
+        "count": 1
+      },
+      {
+        "section": "panels",
+        "category": "module",
+        "status": "QTY_MISMATCH",
+        "count": 1
+      },
+      {
+        "section": "inverter",
+        "category": "gateway",
+        "status": "EXTRA_IN_MATH",
+        "count": 1
+      },
+      {
+        "section": "racking",
+        "category": "mid_clamp",
+        "status": "QTY_MISMATCH",
+        "count": 1
+      },
+      {
+        "section": "inverter",
+        "category": "cell_modem",
+        "status": "EXTRA_IN_MATH",
+        "count": 1
+      },
+      {
+        "section": "inverter",
+        "category": "ct_225a",
+        "status": "EXTRA_IN_MATH",
+        "count": 1
+      },
+      {
+        "section": "racking",
+        "category": "end_cap",
+        "status": "MISSING_FROM_MATH",
+        "count": 1
+      }
+    ]
+  },
+  "orders": [
+    {
+      "order_number": "5013167",
+      "quote_number": "5013167",
+      "customer": "RENEWABLE ENERGY BROKERS",
+      "job_name": "",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "inverter": [
+          {
+            "section": "inverter",
+            "category": "cell_modem",
+            "status": "MATCH",
+            "expected_qty": 1,
+            "computed_qty": 1,
+            "expected_skus": [
+              "ENP CELLMODEM-07-NA-05"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-CELLMODEM"
+            ]
+          },
+          {
+            "section": "inverter",
+            "category": "combiner",
+            "status": "MATCH",
+            "expected_qty": 1,
+            "computed_qty": 1,
+            "expected_skus": [
+              "ENP X-IQ-AM1-240-5-HDK"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-COMBINER"
+            ]
+          },
+          {
+            "section": "inverter",
+            "category": "microinverter",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 33,
+            "computed_qty": 36,
+            "expected_skus": [
+              "ENP IQ8HC-72-M-DOM-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MICRO"
+            ]
+          },
+          {
+            "section": "inverter",
+            "category": "q_cable",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 35,
+            "computed_qty": 38,
+            "expected_skus": [
+              "ENP Q-12-17-240"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-QCABLE"
+            ]
+          },
+          {
+            "section": "inverter",
+            "category": "q_seal_cap",
+            "status": "MATCH",
+            "expected_qty": 2,
+            "computed_qty": 2,
+            "expected_skus": [
+              "ENP Q-SEAL-10"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-QSEAL"
+            ]
+          },
+          {
+            "section": "inverter",
+            "category": "q_term_cap",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 6,
+            "computed_qty": 4,
+            "expected_skus": [
+              "ENP Q-TERM-10"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-QTERM"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 33,
+            "computed_qty": 36,
+            "expected_skus": [
+              "SILFB SIL 440 QD DCA2"
+            ],
+            "computed_skus": [
+              "SILFAB SOL SIL440QD-DCA2"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 87,
+            "computed_qty": 80,
+            "expected_skus": [
+              "IRIDG QM-HUG-01-M1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "deck_screw",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 240,
+            "computed_qty": 480,
+            "expected_skus": [
+              "IRIDG HW-RD1430-01-M1"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-DECKSCREW"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "end_clamp",
+            "status": "MATCH",
+            "expected_qty": 44,
+            "computed_qty": 44,
+            "expected_skus": [
+              "IRIDG UFO-END-01-B1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ENDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "MATCH",
+            "expected_qty": 11,
+            "computed_qty": 11,
+            "expected_skus": [
+              "IRIDG XR-LUG-04-A1"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "MATCH",
+            "expected_qty": 50,
+            "computed_qty": 50,
+            "expected_skus": [
+              "IRIDG UFO-CL-01-B1"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 12,
+            "computed_qty": 26,
+            "expected_skus": [
+              "IRIDG XR-10-168M-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 87,
+            "computed_qty": 80,
+            "expected_skus": [
+              "IRIDG BHW-TB-03-A1"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "splice",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 18,
+            "computed_qty": 12,
+            "expected_skus": [
+              "IRIDG XR10-BOSS-01-M1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-SPLICE"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [
+        "IRIDG BHW-MI-01-A1-US",
+        "EZSLR JB-F.100"
+      ],
+      "unclassified_skus": [
+        "SQD HOM220",
+        "SQD HOM215",
+        "HEYCO M3234",
+        "BPT 102S"
+      ]
+    },
+    {
+      "order_number": "1063652",
+      "quote_number": "1063652",
+      "customer": "LUMINATE ENERGY LLC",
+      "job_name": "Malik Puryear",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "inverter": [
+          {
+            "section": "inverter",
+            "category": "gateway",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 1,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-GATEWAY"
+            ]
+          },
+          {
+            "section": "inverter",
+            "category": "mci_rsd",
+            "status": "MATCH",
+            "expected_qty": 6,
+            "computed_qty": 6,
+            "expected_skus": [
+              "TESLA 1879359-00-X"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MCIRSD"
+            ]
+          },
+          {
+            "section": "inverter",
+            "category": "tesla_string_inverter",
+            "status": "MATCH",
+            "expected_qty": 1,
+            "computed_qty": 1,
+            "expected_skus": [
+              "TESLA 1538000-45-X"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-TESLA-STRING"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "MATCH",
+            "expected_qty": 16,
+            "computed_qty": 16,
+            "expected_skus": [
+              "LONGI LR5-54HPB-410M"
+            ],
+            "computed_skus": [
+              "LONGI LR5-54HPB-410M"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "MATCH",
+            "expected_qty": 38,
+            "computed_qty": 38,
+            "expected_skus": [
+              "K2 4000300"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "MATCH",
+            "expected_qty": 3,
+            "computed_qty": 3,
+            "expected_skus": [
+              "K2 4000006-H"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "MATCH",
+            "expected_qty": 38,
+            "computed_qty": 38,
+            "expected_skus": [
+              "K2 4000145-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "MATCH",
+            "expected_qty": 10,
+            "computed_qty": 10,
+            "expected_skus": [
+              "K2 4000819-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "MATCH",
+            "expected_qty": 38,
+            "computed_qty": 38,
+            "expected_skus": [
+              "K2 4000048"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [
+        "SQD DU222RBUP",
+        "EZSLR JB-1.2",
+        "PVLBL 05-520",
+        "MIL U5934XLBLG",
+        "MIL K5T"
+      ],
+      "unclassified_skus": []
+    },
+    {
+      "order_number": "Alexe Perez",
+      "quote_number": "5013789",
+      "customer": "DAWN TO DUSK SOLAR",
+      "job_name": "ALEXE PEREZ",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 46,
+            "computed_qty": 42,
+            "expected_skus": [
+              "UNIRC SHBUTYLM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 14,
+            "computed_qty": 21,
+            "expected_skus": [
+              "UNIRC NULGMLP1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 46,
+            "computed_qty": 42,
+            "expected_skus": [
+              "UNIRC CCLAMPD1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 12,
+            "computed_qty": 10,
+            "expected_skus": [
+              "UNIRC 185RLM1-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "splice",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 6,
+            "computed_qty": 4,
+            "expected_skus": [
+              "UNIRC RLSPLCM2-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-SPLICE"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [],
+      "unclassified_skus": []
+    },
+    {
+      "order_number": "1116114",
+      "quote_number": "1116114",
+      "customer": "EMPOWER ENERGY SOLUTIONS",
+      "job_name": "RON SIVERNELL RON SIVERNELL",
+      "fully_matched": false,
+      "expand_bom_error": null,
+      "diffs_by_section": {
+        "inverter": [
+          {
+            "section": "inverter",
+            "category": "backup_switch",
+            "status": "MATCH",
+            "expected_qty": 1,
+            "computed_qty": 1,
+            "expected_skus": [
+              "TESLA 1624171-00-X"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-BACKUPSW"
+            ]
+          },
+          {
+            "section": "inverter",
+            "category": "cell_modem",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 1,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-CELLMODEM"
+            ]
+          },
+          {
+            "section": "inverter",
+            "category": "ct_225a",
+            "status": "EXTRA_IN_MATH",
+            "expected_qty": 0,
+            "computed_qty": 1,
+            "expected_skus": [],
+            "computed_skus": [
+              "PLACEHOLDER-CT225"
+            ]
+          },
+          {
+            "section": "inverter",
+            "category": "inverter",
+            "status": "MATCH",
+            "expected_qty": 1,
+            "computed_qty": 1,
+            "expected_skus": [
+              "SOLED USE11400H-USSKBEZ8"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-INVERTER"
+            ]
+          },
+          {
+            "section": "inverter",
+            "category": "optimizer",
+            "status": "MATCH",
+            "expected_qty": 24,
+            "computed_qty": 24,
+            "expected_skus": [
+              "SOLED U650"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-OPTIMIZER"
+            ]
+          },
+          {
+            "section": "inverter",
+            "category": "powerwall_3",
+            "status": "MATCH",
+            "expected_qty": 1,
+            "computed_qty": 1,
+            "expected_skus": [
+              "TESLA 1707000-21-Y"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-PW3"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "section": "panels",
+            "category": "module",
+            "status": "MATCH",
+            "expected_qty": 24,
+            "computed_qty": 24,
+            "expected_skus": [
+              "QCELL Q.PEAK"
+            ],
+            "computed_skus": [
+              "QCELLS Q.PEAK DUO BLK ML-G10.C+ 410"
+            ]
+          }
+        ],
+        "racking": [
+          {
+            "section": "racking",
+            "category": "attachment",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 51,
+            "computed_qty": 58,
+            "expected_skus": [
+              "K2 4000282-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-ATTACH"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "deck_screw",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 320,
+            "computed_qty": 348,
+            "expected_skus": [
+              "K2 4000310"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-DECKSCREW"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "end_cap",
+            "status": "MISSING_FROM_MATH",
+            "expected_qty": 24,
+            "computed_qty": 0,
+            "expected_skus": [
+              "K2 4000176"
+            ],
+            "computed_skus": []
+          },
+          {
+            "section": "racking",
+            "category": "ground_lug",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 6,
+            "computed_qty": 5,
+            "expected_skus": [
+              "K2 4000006-H"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-GROUNDLUG"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "mid_clamp",
+            "status": "MATCH",
+            "expected_qty": 58,
+            "computed_qty": 58,
+            "expected_skus": [
+              "K2 4000145-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-MIDCLAMP"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail",
+            "status": "MATCH",
+            "expected_qty": 13,
+            "computed_qty": 13,
+            "expected_skus": [
+              "K2 4000819-US"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAIL"
+            ]
+          },
+          {
+            "section": "racking",
+            "category": "rail_bolt",
+            "status": "QTY_MISMATCH",
+            "expected_qty": 55,
+            "computed_qty": 58,
+            "expected_skus": [
+              "K2 4000048"
+            ],
+            "computed_skus": [
+              "PLACEHOLDER-RAILBOLT"
+            ]
+          }
+        ]
+      },
+      "electrical_skus_skipped": [
+        "TESLA 1875157-20-Y",
+        "EZSLR JB-F.100",
+        "SQD DU222RB",
+        "K2 4000629-H-US",
+        "TESLA 1807000-20-Y",
+        "TESLA 1978069-XX-Y"
+      ],
+      "unclassified_skus": []
+    }
+  ]
+}

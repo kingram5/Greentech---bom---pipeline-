@@ -1,0 +1,51 @@
+{
+  "_comment": "Enphase microinverter system accessory rules. Quantities and descriptions are best-guesses based on typical residential Enphase IQ8 installs. Kyle: please confirm or correct each entry. The customer-matrix swap layer translates 'category' into the dawn-to-dusk-preferred SKU at render time.",
+  "applies_when": {"inverter_family": "enphase"},
+  "accessories": [
+    {
+      "category": "q_cable",
+      "description": "Enphase Q-cable",
+      "qty_formula": "panel_count",
+      "always_include": true,
+      "_kyle_check": "Confirm 1:1 with microinverter count"
+    },
+    {
+      "category": "q_terminator",
+      "description": "Enphase Q-cable terminator",
+      "qty_formula": "2",
+      "always_include": true,
+      "_kyle_check": "Typically 2 per branch — adjust if multi-branch systems need more"
+    },
+    {
+      "category": "iq_combiner",
+      "description": "Enphase IQ Combiner / Envoy",
+      "qty_formula": "1",
+      "always_include": true
+    },
+    {
+      "category": "cell_modem",
+      "description": "Cellular modem for Envoy",
+      "qty_formula": "1",
+      "always_include": false,
+      "_kyle_check": "Skip on jobs with reliable wired internet?"
+    },
+    {
+      "category": "ct_225",
+      "description": "Enphase CT-225 current transformer",
+      "qty_formula": "1",
+      "always_include": false
+    },
+    {
+      "category": "ac_disconnect",
+      "description": "AC disconnect (NEMA 3R, AHJ-required)",
+      "qty_formula": "1",
+      "always_include": false
+    },
+    {
+      "category": "label_kit",
+      "description": "PV labeling kit (NEC 690 required signage)",
+      "qty_formula": "1",
+      "always_include": true
+    }
+  ]
+}

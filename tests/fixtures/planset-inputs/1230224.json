@@ -1,0 +1,30 @@
+{
+  "order_number": "1230224",
+  "customer_slug": "luminate-fl",
+  "panel_sku": "JA SOLAR JAM54S31-405/MR",
+  "panel_wattage": 405,
+  "panel_dimensions_in": {"length": 67.80, "width": 44.65},
+  "row_groups": [
+    {"orientation": "portrait", "rows": 1, "panels_per_row": 13, "roof_id": "R1"},
+    {"orientation": "portrait", "rows": 1, "panels_per_row": 4, "roof_id": "R2"},
+    {"orientation": "portrait", "rows": 1, "panels_per_row": 12, "roof_id": "R3"},
+    {"orientation": "portrait", "rows": 1, "panels_per_row": 2, "roof_id": "R4"}
+  ],
+  "inverter_system": "tesla_string",
+  "inverter_model": "TESLA 1538000-XX-Y (7.6kW)",
+  "racking_mfr": "k2_crossrail",
+  "battery_target_kwh": 0,
+  "planset_explicit_quantities": {
+    "total_attachments": 108,
+    "rail_count": 17,
+    "splice_count": 8,
+    "mid_clamp_count": 42,
+    "end_clamp_count": 40,
+    "ground_lug_count": 20,
+    "rsd_count": 10,
+    "roof_module_counts": [13, 4, 12, 2],
+    "string_count": 3,
+    "modules_per_string": [14, 13, 4]
+  },
+  "_notes": "Betancourt Miami FL, 4 roofs (R1=13, R2=4, R3=12, R4=2), 31 JA Solar 405W. Tesla 7600 string inverter. K2 CROSSRAIL 44-X 166in rail length. Rail/splice/clamp/lug/attach counts taken verbatim from planset BOM."
+}

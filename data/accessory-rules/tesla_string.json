@@ -1,0 +1,50 @@
+{
+  "_comment": "Tesla 7.6kW string inverter (1538000-XX) + MCI-2 rapid shutdown system. Quantities are placeholders — Kyle: please confirm formulas (MCI ratio especially).",
+  "applies_when": {"inverter_family": "tesla_string"},
+  "accessories": [
+    {
+      "category": "mci_rsd",
+      "description": "Tesla MCI-2 high current rapid shutdown device",
+      "qty_formula": "ceil(panel_count / 3)",
+      "always_include": true,
+      "_kyle_check": "Verify the 1-per-3-panels ratio — adjust formula if different"
+    },
+    {
+      "category": "tesla_gateway",
+      "description": "Tesla Gateway 3",
+      "qty_formula": "1",
+      "always_include": true,
+      "_kyle_check": "Always 1, regardless of storage? Or only when PW3 present?"
+    },
+    {
+      "category": "cell_modem",
+      "description": "Cellular modem for Tesla Gateway",
+      "qty_formula": "1",
+      "always_include": false
+    },
+    {
+      "category": "ct_225",
+      "description": "Tesla Neurio CT (revenue grade)",
+      "qty_formula": "1",
+      "always_include": false
+    },
+    {
+      "category": "dc_disconnect",
+      "description": "DC disconnect (string inverter required)",
+      "qty_formula": "1",
+      "always_include": false
+    },
+    {
+      "category": "ac_disconnect",
+      "description": "AC disconnect (NEMA 3R, AHJ-required)",
+      "qty_formula": "1",
+      "always_include": false
+    },
+    {
+      "category": "label_kit",
+      "description": "PV labeling kit (NEC 690 required signage)",
+      "qty_formula": "1",
+      "always_include": true
+    }
+  ]
+}

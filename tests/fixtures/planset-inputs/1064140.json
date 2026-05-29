@@ -1,0 +1,24 @@
+{
+  "order_number": "1064140",
+  "customer_slug": "luminate-energy",
+  "panel_sku": "LONGI LR5-54HPB-410M",
+  "panel_wattage": 410,
+  "panel_dimensions_in": {"length": 67.80, "width": 44.65},
+  "row_groups": [
+    {"orientation": "portrait", "rows": 2, "panels_per_row": 6, "roof_id": "R1"},
+    {"orientation": "portrait", "rows": 2, "panels_per_row": 7, "roof_id": "R2"},
+    {"orientation": "portrait", "rows": 1, "panels_per_row": 4, "roof_id": "R3"}
+  ],
+  "inverter_system": "tesla_string",
+  "inverter_model": "TESLA 7600",
+  "racking_mfr": "k2_crossrail",
+  "battery_target_kwh": 0,
+  "planset_explicit_quantities": {
+    "total_attachments": 74,
+    "rsd_count": 11,
+    "roof_module_counts": [12, 14, 4],
+    "string_count": 4,
+    "modules_per_string": [12, 8, 6, 4]
+  },
+  "_notes": "McCarty Residence, 3 roofs 20deg tilt at 121/211/301 az, 30 LONGI 410W total. Tesla 7600 (240V) string inverter, 4 strings. Row groups are inferred from roof module counts (12+14+4); per-roof rows/cols are best-guess."
+}

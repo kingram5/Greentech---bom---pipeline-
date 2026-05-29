@@ -1,0 +1,44 @@
+{
+  "order_number": "David Martin",
+  "customer_slug": "dawn-to-dusk-solar",
+  "panel_sku": "AMPS-410P-54BB",
+  "panel_wattage": 410,
+  "panel_dimensions_in": {
+    "length": 67.8,
+    "width": 44.65
+  },
+  "row_groups": [
+    {
+      "orientation": "portrait",
+      "rows": 1,
+      "panels_per_row": 31,
+      "roof_id": "R1"
+    },
+    {
+      "orientation": "portrait",
+      "rows": 1,
+      "panels_per_row": 10,
+      "roof_id": "R2"
+    },
+    {
+      "orientation": "portrait",
+      "rows": 1,
+      "panels_per_row": 26,
+      "roof_id": "R3"
+    }
+  ],
+  "inverter_system": "enphase",
+  "racking_mfr": "unirac_nxt_combo",
+  "battery_target_kwh": 0,
+  "bom_scope": "racking-only",
+  "planset_explicit_quantities": {
+    "module_count": 39,
+    "row_count_per_roof": [
+      31,
+      10,
+      26
+    ],
+    "inverter_lines_from_bom": []
+  },
+  "_notes": "AUTOGEN from BOM David Martin Quote.PDF. Round 2 scope = panels + racking. Panel count derived from planset; per-roof layout is best-guess (1xN per roof) from planset roof table."
+}

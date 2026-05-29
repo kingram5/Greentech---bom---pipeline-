@@ -1,0 +1,48 @@
+{
+  "_comment": "Duracell microinverter system (D600-M2A / D350-M1A). Architecture mirrors Enphase: 1 microinverter per panel, gateway, accessories. Dawn-to-Dusk's customer matrix swaps the actual SKUs to Enphase preferred — these rules describe what the system NEEDS, the matrix decides what brand we ship.",
+  "applies_when": {"inverter_family": "duracell"},
+  "accessories": [
+    {
+      "category": "q_cable",
+      "description": "AC cable per microinverter",
+      "qty_formula": "panel_count",
+      "always_include": true
+    },
+    {
+      "category": "q_terminator",
+      "description": "AC cable terminator (end of trunk)",
+      "qty_formula": "2",
+      "always_include": true
+    },
+    {
+      "category": "gateway",
+      "description": "Communication gateway / DTU",
+      "qty_formula": "1",
+      "always_include": false
+    },
+    {
+      "category": "cell_modem",
+      "description": "Cellular modem for gateway",
+      "qty_formula": "1",
+      "always_include": false
+    },
+    {
+      "category": "ct_225",
+      "description": "Current transformer (revenue grade)",
+      "qty_formula": "1",
+      "always_include": false
+    },
+    {
+      "category": "ac_disconnect",
+      "description": "AC disconnect (NEMA 3R, AHJ-required)",
+      "qty_formula": "1",
+      "always_include": false
+    },
+    {
+      "category": "label_kit",
+      "description": "PV labeling kit (NEC 690 required signage)",
+      "qty_formula": "1",
+      "always_include": true
+    }
+  ]
+}

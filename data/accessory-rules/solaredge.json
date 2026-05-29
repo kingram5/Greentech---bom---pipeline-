@@ -1,0 +1,48 @@
+{
+  "_comment": "SolarEdge string inverter + optimizer system accessory rules. Quantities are placeholders — Kyle: please confirm.",
+  "applies_when": {"inverter_family": "solaredge"},
+  "accessories": [
+    {
+      "category": "optimizer",
+      "description": "SolarEdge optimizer per panel",
+      "qty_formula": "panel_count",
+      "always_include": true
+    },
+    {
+      "category": "gateway",
+      "description": "SolarEdge gateway / monitoring module",
+      "qty_formula": "1",
+      "always_include": true
+    },
+    {
+      "category": "cell_modem",
+      "description": "Cellular modem (SolarEdge SetApp / EVSE pairing)",
+      "qty_formula": "1",
+      "always_include": false
+    },
+    {
+      "category": "ct_225",
+      "description": "Current transformer for revenue grade monitoring",
+      "qty_formula": "1",
+      "always_include": false
+    },
+    {
+      "category": "dc_disconnect",
+      "description": "DC disconnect (string inverter required)",
+      "qty_formula": "1",
+      "always_include": false
+    },
+    {
+      "category": "ac_disconnect",
+      "description": "AC disconnect (NEMA 3R, AHJ-required)",
+      "qty_formula": "1",
+      "always_include": false
+    },
+    {
+      "category": "label_kit",
+      "description": "PV labeling kit (NEC 690 required signage)",
+      "qty_formula": "1",
+      "always_include": true
+    }
+  ]
+}

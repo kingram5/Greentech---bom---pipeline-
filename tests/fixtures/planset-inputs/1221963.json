@@ -1,0 +1,30 @@
+{
+  "order_number": "1221963",
+  "customer_slug": "luminate-energy",
+  "panel_sku": "JA SOLAR JAM54S31-405/MR",
+  "panel_wattage": 405,
+  "panel_dimensions_in": {"length": 67.80, "width": 44.65},
+  "row_groups": [
+    {"orientation": "portrait", "rows": 2, "panels_per_row": 12, "roof_id": "R1"},
+    {"orientation": "portrait", "rows": 2, "panels_per_row": 12, "roof_id": "R2"}
+  ],
+  "inverter_system": "tesla_string",
+  "inverter_model": "TESLA 7600 (1538000-45-X) x2",
+  "inverter_quantity": 2,
+  "racking_mfr": "k2_crossrail",
+  "battery_target_kwh": 0,
+  "planset_explicit_quantities": {
+    "rail_count": 28,
+    "splice_count": 20,
+    "mid_clamp_count": 124,
+    "end_cap_count": 50,
+    "cross_cap_count": 50,
+    "ground_lug_count": 12,
+    "rail_bolt_count": 158,
+    "attachment_count": 158,
+    "rsd_count": 18,
+    "module_count": 48,
+    "inverter_count": 2
+  },
+  "_notes": "Eddie Brooks job, Tampa Bay branch — Luminate Energy Florida. 48 JA Solar 405W modules, TWO Tesla 7600 string inverters. Heavy K2 build (158 attachments, 124 cross clamps, 28 rails). PLANSET PDF is image-only (pdfplumber gets 0 chars across 25 pages) — row group structure is inferred from BOM SKU quantities only, exact layout unknown. Row groups assumed 2x(2x12) portrait based on 48 panel total / 2 strings of 12 implied by 2 inverters."
+}

@@ -1,0 +1,16 @@
+# v1 scaffold. Kyle can expand this file later.
+enphase_dc_cables:
+  items:
+    - Check conductor length
+    - Confirm connector compatibility
+    - Confirm quantity before submit
+tesla_gateway:
+  items:
+    - Confirm gateway model
+    - Confirm breaker/utility requirements
+    - Verify add-on accessories
+solaredge_accessories:
+  items:
+    - Confirm optimizer count
+    - Confirm comms accessories
+    - Verify mounting hardware

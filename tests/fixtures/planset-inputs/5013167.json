@@ -1,0 +1,36 @@
+{
+  "order_number": "5013167",
+  "customer_slug": "renewable-energy-brokers",
+  "panel_sku": "SILFAB SOL SIL440QD-DCA2",
+  "panel_wattage": 440,
+  "panel_dimensions_in": {"length": 67.75, "width": 44.70},
+  "row_groups": [
+    {"orientation": "portrait", "rows": 1, "panels_per_row": 1, "roof_id": "south"},
+    {"orientation": "portrait", "rows": 1, "panels_per_row": 1, "roof_id": "south"},
+    {"orientation": "portrait", "rows": 1, "panels_per_row": 1, "roof_id": "south"},
+    {"orientation": "portrait", "rows": 1, "panels_per_row": 1, "roof_id": "south"},
+    {"orientation": "portrait", "rows": 1, "panels_per_row": 1, "roof_id": "south", "gaps_over_1ft": 2},
+    {"orientation": "portrait", "rows": 1, "panels_per_row": 2, "roof_id": "west"},
+    {"orientation": "portrait", "rows": 1, "panels_per_row": 2, "roof_id": "west"},
+    {"orientation": "portrait", "rows": 1, "panels_per_row": 4, "roof_id": "south"},
+    {"orientation": "portrait", "rows": 1, "panels_per_row": 7, "roof_id": "south"},
+    {"orientation": "portrait", "rows": 1, "panels_per_row": 8, "roof_id": "south"},
+    {"orientation": "portrait", "rows": 1, "panels_per_row": 8, "roof_id": "south"}
+  ],
+  "inverter_system": "enphase",
+  "inverter_model": "ENPHASE IQ8HC-72-M-DOM-US",
+  "racking_mfr": "ironridge_xr10",
+  "battery_target_kwh": 0,
+  "planset_explicit_quantities": {
+    "total_attachments": 93,
+    "rail_count": 20,
+    "splice_count": 12,
+    "mid_clamp_count": 50,
+    "end_clamp_count": 44,
+    "ground_lug_count": 11,
+    "microinverter_count": 36,
+    "branch_count": 4,
+    "modules_per_branch": 9
+  },
+  "_notes": "Coleman Residence Gainesville TX, 4 roofs (R1=14, R2=4, R3=3, R4=15) totaling 36 SILFAB 440W. Enphase IQ8HC microinverters (true microinverter system). IronRidge XR10 racking + Halo Ultragrip attachments. 4 branches of 9 in parallel."
+}

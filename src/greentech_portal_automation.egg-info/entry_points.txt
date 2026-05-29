@@ -1,0 +1,2 @@
+[console_scripts]
+gtpa = greentech_portal_automation.cli:main

@@ -1,0 +1,28 @@
+{
+  "order_number": "1115803",
+  "customer_slug": "empower-energy",
+  "panel_sku": "QCELLS Q.PEAK DUO BLK ML-G10.C+ 410",
+  "panel_wattage": 410,
+  "panel_dimensions_in": {"length": 74.00, "width": 41.10},
+  "row_groups": [
+    {"orientation": "portrait", "rows": 1, "panels_per_row": 17, "roof_id": "R1"},
+    {"orientation": "portrait", "rows": 1, "panels_per_row": 14, "roof_id": "R2"}
+  ],
+  "inverter_system": "solaredge",
+  "inverter_model": "SOLAREDGE USE11400H-USSKBEZ8 (SE10.0KW)",
+  "racking_mfr": "k2_crossrail",
+  "battery_target_kwh": 25,
+  "planset_explicit_quantities": {
+    "total_attachments": 75,
+    "rail_count": 18,
+    "splice_count": 10,
+    "mid_clamp_count": 48,
+    "end_clamp_count": 28,
+    "optimizer_count": 31,
+    "string_count": 3,
+    "modules_per_string": [11, 10, 10],
+    "powerwall_3_count": 1,
+    "powerwall_3_expansion_count": 1
+  },
+  "_notes": "Brown Residence Mansfield TX, 2 roofs (R1=17, R2=14), 31 QCells 410W, SolarEdge inverter + 31 U650 optimizers + Tesla PW3 + 1 expansion (25 kWh total). K2 multimount attachments + K2 CR44-X rails. Row groups inferred 1xN portrait per roof."
+}
